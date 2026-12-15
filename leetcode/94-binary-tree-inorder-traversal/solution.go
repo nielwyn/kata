@@ -31,7 +31,6 @@ type TreeNode struct {
 }
 
 // O(n) time, O(h) space
-// var out []int
 // func inorderTraversal(root *TreeNode) []int {
 // 	if root == nil {
 // 		return nil
