@@ -60,4 +60,4 @@ func inorderTraversal(root *TreeNode) []int {
 	return out
 }
 
-// TODO: revisit problem
+// TODO: revisit inorder/preorder/postorder traversal
